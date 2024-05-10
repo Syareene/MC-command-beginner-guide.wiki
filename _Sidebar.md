@@ -1,4 +1,4 @@
-## コマンドガイド
+# コマンドガイド
 ### 初心者向け
 **[第0回 環境構築をしよう](https://github.com/Syareene/MC-command-beginner-guide/wiki/%E7%AC%AC0%E5%9B%9E-%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E3%82%92%E3%81%97%E3%82%88%E3%81%86)**  
 **[第1回 今の実力を知ろう！](https://github.com/Syareene/MC-command-beginner-guide/wiki/%E7%AC%AC1%E5%9B%9E-%E4%BB%8A%E3%81%AE%E5%AE%9F%E5%8A%9B%E3%82%92%E7%9F%A5%E3%82%8D%E3%81%86%EF%BC%81)**  
